@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Mohan
 
-<!--
-**mohanlalch298-a11y/mohanlalch298-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Content Creator | Video Editing & Social Media | Rohtak, Haryana**
 
-Here are some ideas to get you started:
+I create short-form video content for Instagram, including cinematic reels and anime-style edits. Alongside content creation, I'm learning Python and building small, practical tools that solve everyday problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- Short-form video creation for Instagram
+- Video editing and cinematic reel production
+- Social media content planning
+- Learning Python through small personal projects
+
+## Featured project
+
+### [USDT Profit Tracker](https://github.com/mohanlalch298-a11y/usdt-profit-tracker)
+
+A simple Python tool to calculate USDT buy/sell profit, including fees and profit percentage.
+
+## Currently learning
+
+- Python programming
+- Building useful automation and calculator tools
+- Improving video editing and content strategy
+
+## Connect with me
+
+- Instagram: [@mohanlal.chandaliya](https://www.instagram.com/mohanlal.chandaliya/)
+
+---
+
+*Creating content, learning by building, and improving one project at a time.*
